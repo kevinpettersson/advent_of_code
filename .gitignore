@@ -1,1 +1,9 @@
 .venv
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
