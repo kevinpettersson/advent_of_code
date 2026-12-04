@@ -21,4 +21,20 @@ def part1(data):
 
 def part2(data):
 
-    return None
+    freq = {}
+
+    # count occurences of each color
+    for color in data:
+        freq[color] = freq.get(color, 0) + 1
+
+    # the order needed for maximum distance
+    order = ['r', 'v', 'b', 'g', 'y', 'o']
+    waypoints = []
+    for color in order:
+
+        count = freq.get(color, 0)
+
+        for _ in range(count):
+            waypoints.append(color)
+    
+    return part1(waypoints)
